@@ -1,2 +1,2 @@
-# Helm 기반 배포시 참고
+# Helm 기반 배포
 [Kafka on Kubernetes](https://www.magalix.com/blog/kafka-on-kubernetes-and-deploying-best-practice)
